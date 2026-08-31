@@ -1,8 +1,8 @@
 <h1 align="center">Federico Fernández García</h1>
 
 <p align="center">
-  Buenos Aires, Argentina · Self-taught<br/>
-  <strong>AI agents, Python backends, and the infrastructure underneath</strong>
+  <strong>AI agents in production · Python backends · Infrastructure</strong><br/>
+  Buenos Aires, Argentina
 </p>
 
 <p align="center">
@@ -12,35 +12,32 @@
 
 ---
 
-### Hi, I'm Fede
+### About
 
-My job title depends on the day.
+**Right now, five AI agents I designed are selling over WhatsApp to real customers.**
+I built them, I deployed them, and I'm the one who gets called when one of them
+misbehaves.
 
-Some days I'm designing an AI agent that sells over WhatsApp — five of them are live
-right now, talking to real customers for a beverage distributor. Other days I'm writing
-a FastAPI endpoint, migrating a live database, or shipping a Next.js portal. And some
-days I'm figuring out why the mail from one domain silently disappears. That one turned
-out to be that the messages never left the external provider at all, and I could prove
-it with the trace.
+I work across the whole stack a company actually runs on: the agent's prompt and its
+planner, the FastAPI service behind it, the Next.js portals people log into every
+morning, and the Microsoft 365 tenant and network underneath all of it. That range is
+the point — nothing sits blocked waiting for another team to get to it.
 
-I learned all of this on systems that were already in production and couldn't go down
-while I figured them out. That leaves marks. I don't claim a system works until I've
-checked it that morning. I write down what broke and why. And when something goes
-wrong at 2 AM there's no other team to escalate to, so I got good at building things
-that don't.
+I'm self-taught, and I learned on systems that were already in production and couldn't
+go down while I learned them. That shaped how I work: I verify before I claim something
+runs, I only ship what I can explain, and I know precisely where my limits are.
 
-The thing I'm actually best at: walking into code I didn't write, reading all of it,
-and coming back with the root cause and the evidence — not a theory.
-
-If you need one person who can go from the LLM prompt down to the router config
-without handing off, that's me.
+What I'm best at is diagnosis. I walk into code I didn't write, read all of it, and come
+back with the root cause and the evidence. Like the case where a company's mail to one
+domain kept vanishing — everyone was looking at the mail server; the messages were never
+leaving the external provider at all, and I could prove it.
 
 ---
 
 ### Things I've built
 
-Most of my work is private client code, so these are descriptions rather than links.
-The first two are public and you can open them right now.
+Most of what I build runs behind a client's login, so these are descriptions. The first
+two are public and you can open them right now.
 
 <table>
 <tr>
@@ -140,7 +137,5 @@ no alarm at all.
 ### Credentials
 
 **Odoo — Project Leader Onboarding**, completed July 2026
-**Cisco CCNA 200-301** — studying, hence the site above
-Everything else: self-taught, on production systems, usually under pressure.
-
-<sub>Also: Boca fan. Which is its own kind of on-call rotation.</sub>
+**Cisco CCNA 200-301** — in preparation; the study site above is mine
+Everything else: self-taught, on live systems, with the pager in my hand.
