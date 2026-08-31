@@ -1,8 +1,8 @@
 <h1 align="center">Federico Fernández García</h1>
 
 <p align="center">
-  <strong>Systems Engineer — AI Agents, Backends & Infrastructure</strong><br/>
-  Buenos Aires, Argentina
+  Buenos Aires, Argentina · Self-taught<br/>
+  <strong>AI agents, Python backends, and the infrastructure underneath</strong>
 </p>
 
 <p align="center">
@@ -12,43 +12,35 @@
 
 ---
 
-### About
+### Hi, I'm Fede
 
-I build systems that have to work every single day, and then I keep them running.
+My job title depends on the day.
 
-Self-taught. My range is unusual on purpose: I design **AI agents that talk to real
-customers over WhatsApp**, write the **Python backends** they depend on, ship the
-**Next.js apps** people log into, and administer the **network and Microsoft 365 tenant**
-underneath. When something breaks at 2 AM, there is no other team to escalate to — so I
-learned to build things that don't.
+Some days I'm designing an AI agent that sells over WhatsApp — five of them are live
+right now, talking to real customers for a beverage distributor. Other days I'm writing
+a FastAPI endpoint, migrating a live database, or shipping a Next.js portal. And some
+days I'm figuring out why the mail from one domain silently disappears. That one turned
+out to be that the messages never left the external provider at all, and I could prove
+it with the trace.
 
-What I actually do best: walk into a system I didn't write, read all of it, and come back
-with the root cause and the evidence. Not a theory.
+I learned all of this on systems that were already in production and couldn't go down
+while I figured them out. That leaves marks. I don't claim a system works until I've
+checked it that morning. I write down what broke and why. And when something goes
+wrong at 2 AM there's no other team to escalate to, so I got good at building things
+that don't.
 
-My work spans:
+The thing I'm actually best at: walking into code I didn't write, reading all of it,
+and coming back with the root cause and the evidence — not a theory.
 
-- **AI Agents** — Conversational agents in production across WhatsApp, Instagram and
-  Messenger. Dual-engine architecture: an LLM planner over a flow graph backed by a
-  deterministic state machine, a guardrail bank, rule validators with autofix, and a
-  kill switch per module. They sell, they book meetings, and they hand off to humans
-  when they should.
-- **Backends** — Python and FastAPI over PostgreSQL. Versioned external contracts,
-  token auth, rate limiting, migrations against live databases, and test suites in the
-  thousands.
-- **Full Stack** — Next.js App Router, TypeScript, Prisma and Drizzle, Auth.js with
-  Entra ID SSO, offline-first PWAs. Deployed on Vercel.
-- **Infrastructure & IT** — Linux VPS, PM2, systemd, nginx. Microsoft 365 for 130+
-  seats: Exchange Online, Entra ID, SharePoint via Graph. Multi-site networks with
-  unified controllers, DPI, ACLs and DNS filtering.
-- **Auditing** — Full reads of unfamiliar repositories, incident forensics, and security
-  reviews. Findings reported with evidence, not guesses.
+If you need one person who can go from the LLM prompt down to the router config
+without handing off, that's me.
 
 ---
 
-### Featured work
+### Things I've built
 
-Most of what I build is private client work, so what follows are descriptions, not links.
-The exception is public and you can read it right now.
+Most of my work is private client code, so these are descriptions rather than links.
+The first two are public and you can open them right now.
 
 <table>
 <tr>
@@ -56,75 +48,76 @@ The exception is public and you can read it right now.
 
 #### [CCNA sin vueltas](https://fernandezfederico1899-hue.github.io/ccna-sin-vueltas/)
 
-A 29-module CCNA 200-301 study site in Spanish, written from zero because everything I
-found assumed exactly what I didn't know yet. Interactive subnet calculator, an infinite
-practice generator, 14 worked subnetting exercises, and a 60-question mock exam weighted
-by the official domains. Every subnetting answer verified against Python's `ipaddress` —
-250 generated exercises, 250 correct.
+A 29-module CCNA study site in Spanish. I wrote it because every resource I found
+assumed exactly the thing I didn't know yet, and I was reading it tired after work.
+It has a subnet calculator, an infinite practice generator and a 60-question mock exam
+weighted like the real one. I checked every subnetting answer against Python's
+`ipaddress` library — 250 generated exercises, 250 correct.
 
-`HTML` `JavaScript` `Python` `SVG` `Zero dependencies`
-
-</td>
-<td width="50%" valign="top">
-
-#### WhatsApp Sales Agents
-
-Five conversational agents live in production for a consumer goods distributor. The main
-one runs on a dual-brain design: a monolithic prompt engine handles open conversation
-while an LLM planner walks a flow graph for structured sales journeys, with a
-deterministic fallback so the agent never drops a customer mid-thread.
-
-`Python` `FastAPI` `Anthropic API` `PostgreSQL` `ChromaDB` `Baileys`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### B2C Ecommerce
-
-Storefront taken from empty repo to a real paid order: catalog, live courier quoting,
-payment provider integration, webhook reconciliation and fulfillment records. Validated
-end to end in production behind a one-shot test lane with its own kill switch, so the
-first real charge couldn't leak into the live store.
-
-`Next.js` `TypeScript` `Firebase` `Mercado Pago`
+`HTML` `JavaScript` `Python` `No dependencies`
 
 </td>
 <td width="50%" valign="top">
 
-#### GPS Attendance PWA
+#### [Prode 2026](https://github.com/fernandezfederico1899-hue/prode-2026)
 
-Clock-in app for 100+ field employees across active construction sites. Geofence
-validated server-side with Haversine, server-authoritative timestamps, offline-first with
-IndexedDB and deferred sync, and an automated daily report to HR. Installable by link,
-no app store.
+World Cup pool for a group of friends. The hard part wasn't the app, it was syncing
+results from a free-tier football API that sometimes reports a finished match as still
+scheduled. The sync job reconciles against the API even when nothing is in its window,
+rescues stuck matches, and repairs playoff bracket slots that went stale.
 
-`Next.js` `Serwist` `Drizzle` `PostgreSQL` `Vitest`
+`Next.js 16` `Drizzle` `Neon` `NextAuth` `Vercel Cron`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### Engineering Portals
+#### WhatsApp sales agents
 
-Four internal portals in production for an industrial company: Gantt planner, construction
-document control, reporting, and a support desk that ingests tickets automatically from
-corporate forms through the Graph API.
+Five agents in production. The main one has two brains: a prompt engine for open
+conversation, and an LLM planner walking a flow graph for structured sales journeys,
+with a deterministic fallback so a customer never gets dropped mid-thread. Guardrails,
+rule validators and a kill switch per module, because an agent that talks to customers
+needs an off button you can actually reach.
 
-`Next.js` `Prisma` `Auth.js` `Entra ID` `Neon`
+`Python` `FastAPI` `Anthropic API` `PostgreSQL` `ChromaDB`
 
 </td>
 <td width="50%" valign="top">
 
-#### Compliance Automation
+#### Attendance PWA for the field
 
-Scheduled bot that scrapes a third-party compliance portal across six construction
-projects, diffs against persisted state — with backup and corruption recovery so a bad
-read never fires a false alarm — and emails only what actually changed.
+100+ construction workers clocking in from sites, half of them with no signal. Location
+checked on the server, never trusted from the phone. Works offline and syncs later.
+HR gets one spreadsheet every morning without asking anyone.
 
-`Python` `Playwright` `PM2` `SMTP`
+`Next.js` `Serwist` `Drizzle` `PostgreSQL`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### Four internal portals
+
+Gantt planner, construction document control, reporting and a support desk for an
+industrial company with three sites. Tickets arrive on their own from the corporate
+forms people already used, so nobody had to change how they ask for help.
+
+`Next.js` `Prisma` `Auth.js` `Entra ID`
+
+</td>
+<td width="50%" valign="top">
+
+#### A bot that reads a portal nobody wants to read
+
+Scrapes a compliance portal across six construction projects, diffs against saved
+state, and emails only what actually changed. It keeps a backup of that state and
+recovers from corruption, because a bad read that fires a false alarm is worse than
+no alarm at all.
+
+`Python` `Playwright` `PM2`
 
 </td>
 </tr>
@@ -135,18 +128,19 @@ read never fires a false alarm — and emails only what actually changed.
 ### Stack
 
 **Languages** · Python · TypeScript · SQL
-**Backend** · FastAPI · SQLAlchemy · Alembic · pytest · Node.js
+**Backend** · FastAPI · SQLAlchemy · Alembic · pytest
 **Frontend** · Next.js · React · Tailwind · Prisma · Drizzle
-**AI** · Anthropic API · agent design · RAG · guardrails · prompt caching
+**AI** · Anthropic API · agent design · RAG · guardrails
 **Data** · PostgreSQL · Supabase · Neon · Redis
-**Infra** · Linux · PM2 · systemd · nginx · Vercel · Firebase
-**Corporate IT** · Microsoft 365 · Exchange · Entra ID · Graph · Omada · VPN · DNS
-**ERP** · Odoo
+**Infra** · Linux · PM2 · systemd · nginx · Vercel
+**Corporate IT** · Microsoft 365 · Exchange · Entra ID · Graph · networking
 
 ---
 
 ### Credentials
 
-**Odoo — Project Leader Onboarding**, Certificate of Completion (July 2026)
-**Cisco CCNA 200-301** — in preparation
-Everything else: self-taught, on systems that were already in production.
+**Odoo — Project Leader Onboarding**, completed July 2026
+**Cisco CCNA 200-301** — studying, hence the site above
+Everything else: self-taught, on production systems, usually under pressure.
+
+<sub>Also: Boca fan. Which is its own kind of on-call rotation.</sub>
