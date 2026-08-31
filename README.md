@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/federico-fernandez-garcia-8297bb2b6">LinkedIn</a> ·
-  <a href="https://fernandezfederico1899-hue.github.io/ccna-200-301-es/">CCNA sin vueltas</a>
+  <a href="https://fedefernandezgarcia.github.io/ccna-200-301-es/">CCNA sin vueltas</a>
 </p>
 
 ---
@@ -43,7 +43,7 @@ two are public and you can open them right now.
 <tr>
 <td width="50%" valign="top">
 
-#### [CCNA sin vueltas](https://fernandezfederico1899-hue.github.io/ccna-200-301-es/)
+#### [CCNA sin vueltas](https://fedefernandezgarcia.github.io/ccna-200-301-es/)
 
 A 29-module CCNA study site in Spanish. I wrote it because every resource I found
 assumed exactly the thing I didn't know yet, and I was reading it tired after work.
@@ -56,7 +56,7 @@ weighted like the real one. I checked every subnetting answer against Python's
 </td>
 <td width="50%" valign="top">
 
-#### [Prode 2026](https://github.com/fernandezfederico1899-hue/prode-2026)
+#### [Prode 2026](https://github.com/fedefernandezgarcia/prode-2026)
 
 World Cup pool for a group of friends. The hard part wasn't the app, it was syncing
 results from a free-tier football API that sometimes reports a finished match as still
