@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/federico-fernandez-garcia-8297bb2b6"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://fedefernandezgarcia.github.io/ccna-200-301-es/"><img src="https://img.shields.io/badge/CCNA%20sin%20vueltas-0E5A66?style=flat&logo=cisco&logoColor=white" alt="CCNA sin vueltas"/></a>
+  <a href="https://fedefernandezgarcia.github.io/ccna-200-301-es/"><img src="https://img.shields.io/badge/CCNA%20200--301-0E5A66?style=flat&logo=cisco&logoColor=white" alt="CCNA 200-301"/></a>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI"/>
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js"/>
@@ -57,7 +57,7 @@ two are public and you can open them right now.
 <tr>
 <td width="50%" valign="top">
 
-#### [CCNA sin vueltas](https://fedefernandezgarcia.github.io/ccna-200-301-es/)
+#### [CCNA 200-301 Study Guide](https://fedefernandezgarcia.github.io/ccna-200-301-es/)
 
 A 29-module CCNA study site in Spanish. I wrote it because every resource I found
 assumed exactly the thing I didn't know yet, and I was reading it tired after work.
