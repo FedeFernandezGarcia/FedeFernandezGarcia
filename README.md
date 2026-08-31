@@ -1,36 +1,50 @@
 <h1 align="center">Federico Fernández García</h1>
 
 <p align="center">
-  <strong>AI agents in production · Python backends · Infrastructure</strong><br/>
-  Buenos Aires, Argentina
+  <strong>AI Engineer</strong> — Production Agents · Python Backends · Infrastructure<br/>
+  <sub>Buenos Aires, Argentina</sub>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/federico-fernandez-garcia-8297bb2b6">LinkedIn</a> ·
-  <a href="https://fedefernandezgarcia.github.io/ccna-200-301-es/">CCNA sin vueltas</a>
+  <a href="https://www.linkedin.com/in/federico-fernandez-garcia-8297bb2b6"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://fedefernandezgarcia.github.io/ccna-200-301-es/"><img src="https://img.shields.io/badge/CCNA%20sin%20vueltas-0E5A66?style=flat&logo=cisco&logoColor=white" alt="CCNA sin vueltas"/></a>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
 </p>
 
 ---
 
 ### About
 
-**Right now, five AI agents I designed are selling over WhatsApp to real customers.**
-I built them, I deployed them, and I'm the one who gets called when one of them
-misbehaves.
+**AI Engineer** focused on **production agents**, **Python backends**, and the
+**infrastructure underneath them**. I design end-to-end systems and then keep them
+alive — which in my case means the same person writes the agent's planner, the API
+behind it, the portal people log into, and the network it all runs on.
 
-I work across the whole stack a company actually runs on: the agent's prompt and its
-planner, the FastAPI service behind it, the Next.js portals people log into every
-morning, and the Microsoft 365 tenant and network underneath all of it. That range is
-the point — nothing sits blocked waiting for another team to get to it.
+Right now **five agents I built are live in production** for a consumer goods
+distributor, selling and booking meetings over WhatsApp, Instagram and Messenger.
 
-I'm self-taught, and I learned on systems that were already in production and couldn't
-go down while I learned them. That shaped how I work: I verify before I claim something
-runs, I only ship what I can explain, and I know precisely where my limits are.
+Self-taught, on systems that were already in production and couldn't go down while I
+learned them. That's why I verify before I claim something runs, and why I only ship
+what I can explain.
 
-What I'm best at is diagnosis. I walk into code I didn't write, read all of it, and come
-back with the root cause and the evidence. Like the case where a company's mail to one
-domain kept vanishing — everyone was looking at the mail server; the messages were never
-leaving the external provider at all, and I could prove it.
+My work spans:
+
+- **AI Agents & Orchestration** — Dual-engine conversational agents: an LLM planner over
+  a flow graph backed by a deterministic state machine, guardrail banks, rule validators
+  with autofix, and a kill switch per module
+- **Backends** — Python and FastAPI over PostgreSQL: versioned external contracts, token
+  auth, rate limiting, migrations against live databases, test suites in the thousands
+- **Full Stack** — Next.js App Router, TypeScript, Prisma and Drizzle, Auth.js with Entra
+  ID SSO, offline-first PWAs, payment integrations
+- **Infrastructure & Corporate IT** — Linux VPS with PM2 and systemd, Microsoft 365 for
+  130+ seats, Exchange, Entra ID, SharePoint via Graph, multi-site networks with DPI,
+  ACLs and DNS filtering
+- **Diagnosis** — Full reads of unfamiliar codebases, incident forensics and security
+  audits. I walk into code I didn't write and come back with the root cause and the
+  evidence, not a theory
 
 ---
 
