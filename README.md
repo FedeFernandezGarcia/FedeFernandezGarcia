@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/federico-fernandez-garcia-8297bb2b6">LinkedIn</a> ·
-  <a href="https://fernandezfederico1899-hue.github.io/ccna-sin-vueltas/">CCNA sin vueltas</a>
+  <a href="https://fernandezfederico1899-hue.github.io/ccna-200-301-es/">CCNA sin vueltas</a>
 </p>
 
 ---
@@ -43,7 +43,7 @@ two are public and you can open them right now.
 <tr>
 <td width="50%" valign="top">
 
-#### [CCNA sin vueltas](https://fernandezfederico1899-hue.github.io/ccna-sin-vueltas/)
+#### [CCNA sin vueltas](https://fernandezfederico1899-hue.github.io/ccna-200-301-es/)
 
 A 29-module CCNA study site in Spanish. I wrote it because every resource I found
 assumed exactly the thing I didn't know yet, and I was reading it tired after work.
