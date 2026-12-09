@@ -1,155 +1,125 @@
-<h1 align="center">Federico Fernández García</h1>
+# Federico Fernández García
 
-<p align="center">
-  <strong>AI Engineer</strong> — Production Agents · Python Backends · Infrastructure<br/>
-  <sub>Buenos Aires, Argentina</sub>
-</p>
+**Software Engineer | Backend, AI Systems & Infrastructure**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/federico-fernandez-garcia-8297bb2b6"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://fedefernandezgarcia.github.io/ccna-200-301-es/"><img src="https://img.shields.io/badge/CCNA%20200--301-0E5A66?style=flat&logo=cisco&logoColor=white" alt="CCNA 200-301"/></a>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-</p>
+Buenos Aires, Argentina · [LinkedIn](https://www.linkedin.com/in/federico-fernandez-garcia-8297bb2b6)
 
----
+I design, develop and maintain software systems, with experience in enterprise applications, AI integration, backend engineering and infrastructure.
 
-### About
+My background in corporate IT and networking complements my work in software development, particularly in system architecture, security, reliability and production operations.
 
-**AI Engineer** focused on **production agents**, **Python backends**, and the
-**infrastructure underneath them**. I design end-to-end systems and then keep them
-alive — which in my case means the same person writes the agent's planner, the API
-behind it, the portal people log into, and the network it all runs on.
+## Engineering interests
 
-Right now **five agents I built are live in production** for a consumer goods
-distributor, selling and booking meetings over WhatsApp, Instagram and Messenger.
+- Backend engineering and distributed systems
+- Systems programming with Rust
+- Software architecture and domain modeling
+- AI orchestration and local inference
+- Enterprise integrations and process automation
+- Infrastructure, networking and security
+- Automated testing and software reliability
 
-Self-taught, on systems that were already in production and couldn't go down while I
-learned them. That's why I verify before I claim something runs, and why I only ship
-what I can explain.
+## Professional projects
 
-My work spans:
+### Bahisa Sistemas — Enterprise Software & Infrastructure
 
-- **AI Agents & Orchestration** — Dual-engine conversational agents: an LLM planner over
-  a flow graph backed by a deterministic state machine, guardrail banks, rule validators
-  with autofix, and a kill switch per module
-- **Backends** — Python and FastAPI over PostgreSQL: versioned external contracts, token
-  auth, rate limiting, migrations against live databases, test suites in the thousands
-- **Full Stack** — Next.js App Router, TypeScript, Prisma and Drizzle, Auth.js with Entra
-  ID SSO, offline-first PWAs, payment integrations
-- **Infrastructure & Corporate IT** — Linux VPS with PM2 and systemd, Microsoft 365 for
-  130+ seats, Exchange, Entra ID, SharePoint via Graph, multi-site networks with DPI,
-  ACLs and DNS filtering
-- **Diagnosis** — Full reads of unfamiliar codebases, incident forensics and security
-  audits. I walk into code I didn't write and come back with the root cause and the
-  evidence, not a theory
+Primary developer across multiple internal applications and automation services for an industrial and engineering company.
 
----
+**Enterprise applications**
 
-### Things I've built
+- Project planning and Gantt-based scheduling.
+- Document management and compliance platforms.
+- Human resources and employee management.
+- Offline-first field attendance for 100+ workers.
+- IT service desk and operational reporting.
+- Procurement and purchasing workflows.
 
-Most of what I build runs behind a client's login, so these are descriptions. The first
-two are public and you can open them right now.
+**Automation & integrations**
 
-<table>
-<tr>
-<td width="50%" valign="top">
+- Compliance monitoring and document expiration tracking.
+- Browser automation and external platform integrations.
+- WhatsApp and Odoo integration.
+- ERP integrations with Odoo and Tango Gestión.
+- Scheduled background processing and automated reporting.
+- Microsoft 365 and corporate identity integrations.
 
-#### [CCNA 200-301 Study Guide](https://fedefernandezgarcia.github.io/ccna-200-301-es/)
+**Infrastructure & operations**
 
-A 29-module CCNA study site in Spanish. I wrote it because every resource I found
-assumed exactly the thing I didn't know yet, and I was reading it tired after work.
-It has a subnet calculator, an infinite practice generator and a 60-question mock exam
-weighted like the real one. I checked every subnetting answer against Python's
-`ipaddress` library — 250 generated exercises, 250 correct.
+- Application deployment and service management.
+- Database migrations and backup strategies.
+- Corporate SSO and role-based access control.
+- Production monitoring and incident analysis.
+- Multi-site networking and server administration.
 
-`HTML` `JavaScript` `Python` `No dependencies`
+`Python` `TypeScript` `Next.js` `React` `PostgreSQL` `Supabase` `Prisma` `Drizzle` `Playwright` `Odoo` `Microsoft Graph` `Entra ID` `PM2` `Vercel`
 
-</td>
-<td width="50%" valign="top">
+### EnergizarAI — Commercial Systems & AI
 
-#### [Prode 2026](https://github.com/fedefernandezgarcia/prode-2026)
+Contributed to the development of a commercial management platform integrating CRM functionality with conversational AI systems.
 
-World Cup pool for a group of friends. The hard part wasn't the app, it was syncing
-results from a free-tier football API that sometimes reports a finished match as still
-scheduled. The sync job reconciles against the API even when nothing is in its window,
-rescues stuck matches, and repairs playoff bracket slots that went stale.
+- Sales pipelines, quotations and order management.
+- Inventory, logistics and collections workflows.
+- Backend services and database integration.
+- Conversational agents for sales and appointment scheduling.
+- LLM-based planning with deterministic state machines.
+- Workflow validation and operational safety controls.
+- Security auditing and production environment analysis.
 
-`Next.js 16` `Drizzle` `Neon` `NextAuth` `Vercel Cron`
+`Python` `FastAPI` `SQLAlchemy` `Alembic` `PostgreSQL` `Next.js` `TypeScript` `Anthropic API` `ChromaDB`
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+## Personal projects
 
-#### WhatsApp sales agents
+### Multi-agent desktop platform
 
-Five agents in production. The main one has two brains: a prompt engine for open
-conversation, and an LLM planner walking a flow graph for structured sales journeys,
-with a deterministic fallback so a customer never gets dropped mid-thread. Guardrails,
-rule validators and a kill switch per module, because an agent that talks to customers
-needs an off button you can actually reach.
+**In development**
 
-`Python` `FastAPI` `Anthropic API` `PostgreSQL` `ChromaDB`
+A local desktop application for coordinating coding agents across Git repositories.
 
-</td>
-<td width="50%" valign="top">
+The architecture focuses on domain isolation, explicit permission boundaries, repository-scoped authorization and secure communication between processes.
 
-#### Attendance PWA for the field
+Engineering practices include architecture decision records, threat modeling, automated security testing and mutation testing.
 
-100+ construction workers clocking in from sites, half of them with no signal. Location
-checked on the server, never trusted from the phone. Works offline and syncs later.
-HR gets one spreadsheet every morning without asking anyone.
+`Rust` `Tauri` `Cargo` `IPC` `Git`
 
-`Next.js` `Serwist` `Drizzle` `PostgreSQL`
+### Voice Studio
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+A Windows desktop application for local speech recognition and dictation, designed around on-device audio processing and GPU-accelerated inference.
 
-#### Four internal portals
+`Rust` `Tauri` `Local inference`
 
-Gantt planner, construction document control, reporting and a support desk for an
-industrial company with three sites. Tickets arrive on their own from the corporate
-forms people already used, so nobody had to change how they ask for help.
+## Public repositories
 
-`Next.js` `Prisma` `Auth.js` `Entra ID`
+| Project | Description |
+|---|---|
+| [CCNA 200-301 Study Guide](https://github.com/FedeFernandezGarcia/ccna-200-301-es) | Spanish-language networking study platform with 29 modules, subnetting exercises and mock exams. Validated 250 generated exercises against Python's `ipaddress` library. |
+| [Prode 2026](https://github.com/FedeFernandezGarcia/prode-2026) | World Cup prediction platform with scheduled result synchronization, API reconciliation and automatic playoff bracket updates. |
 
-</td>
-<td width="50%" valign="top">
+[CCNA Study Guide — Live site](https://fedefernandezgarcia.github.io/ccna-200-301-es/)
 
-#### A bot that reads a portal nobody wants to read
+## Technology stack
 
-Scrapes a compliance portal across six construction projects, diffs against saved
-state, and emails only what actually changed. It keeps a backup of that state and
-recovers from corruption, because a bad read that fires a false alarm is worse than
-no alarm at all.
+| Domain | Technologies |
+|---|---|
+| Languages | Rust, Python, TypeScript, JavaScript, SQL |
+| Backend | FastAPI, SQLAlchemy, Alembic, asyncpg, REST APIs |
+| Systems & desktop | Tauri, Cargo, IPC, WebView2 |
+| Frontend | Next.js, React, Tailwind CSS |
+| Databases | PostgreSQL, Redis, ChromaDB |
+| Data access | Prisma, Drizzle, SQLAlchemy |
+| AI & inference | Anthropic API, Ollama, RAG, LLM orchestration |
+| Infrastructure | Linux, Windows Server, nginx, PM2, systemd |
+| Deployment | Vercel, Supabase, Neon, VPS |
+| Version control | Git, GitHub, GitHub Actions |
+| Testing | pytest, Playwright, Cargo test, Clippy, mutation testing |
+| Architecture | Domain modeling, state machines, ADRs, API contracts |
+| Security | RBAC, OAuth, SSO, threat modeling, security auditing |
+| Enterprise systems | Odoo, Tango Gestión, Microsoft 365, Microsoft Graph |
+| Networking | TCP/IP, DNS, DHCP, VLANs, VPNs, ACLs |
 
-`Python` `Playwright` `PM2`
+## Professional development
 
-</td>
-</tr>
-</table>
+- Odoo — Project Leader Onboarding, completed July 2026.
+- Cisco CCNA 200-301 — currently preparing for the exam.
 
----
+## Contact
 
-### Stack
-
-**Languages** · Python · TypeScript · SQL
-**Backend** · FastAPI · SQLAlchemy · Alembic · pytest
-**Frontend** · Next.js · React · Tailwind · Prisma · Drizzle
-**AI** · Anthropic API · agent design · RAG · guardrails
-**Data** · PostgreSQL · Supabase · Neon · Redis
-**Infra** · Linux · PM2 · systemd · nginx · Vercel
-**Corporate IT** · Microsoft 365 · Exchange · Entra ID · Graph · networking
-
----
-
-### Credentials
-
-**Odoo — Project Leader Onboarding**, completed July 2026
-**Cisco CCNA 200-301** — in preparation; the study site above is mine
-Everything else: self-taught, on live systems, with the pager in my hand.
+[LinkedIn](https://www.linkedin.com/in/federico-fernandez-garcia-8297bb2b6)
